@@ -47,6 +47,7 @@ ioctl: VIDIOC_ENUM_FMT
 			Interval: Discrete 0.017s (60.000 fps)
 			Interval: Discrete 0.033s (30.000 fps)
 ```
+```
 kohlbrecher@kohlbrecher-i7:~$ uvcdynctrl -l
 Listing available devices:
   video0   USB Camera-OV580
@@ -65,5 +66,5 @@ Listing available devices:
     Entity 4: USB Camera-OV580. Type: 131072, Revision: 0, Flags: 0, Group-id: 0, Pads: 2, Links: 0
       Subdevice:       Entity: 4, Pad 0, Flags: 1
       Entity: 4, Pad 1, Flags: 2
-
+```
 
